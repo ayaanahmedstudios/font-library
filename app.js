@@ -1,5 +1,24 @@
 const FONT_CATALOGUE = [
   {
+    name: "Akkurat Std",
+    folder: "AkkuratStd",
+    category: "sans",
+    source: "Lineto",
+    sourceUrl: "https://lineto.com/typefaces/akkurat",
+    licenseType: "restricted",
+    licenseLabel: "Commercial Font (Paid License Required)",
+    variable: false,
+    axes: [],
+    files: [
+      ["AkkuratStd-Light.otf", 300, "normal"],
+      ["AkkuratStd-LightItalic.otf", 300, "italic"],
+      ["AkkuratStd.otf", 400, "normal"],
+      ["AkkuratStd-Italic.otf", 400, "italic"],
+      ["AkkuratStd-Bold.otf", 700, "normal"],
+      ["AkkuratStd-BoldItalic.otf", 700, "italic"]
+    ]
+  },
+  {
     name: "Aktura",
     folder: "Aktura",
     category: "display",
@@ -36,6 +55,30 @@ const FONT_CATALOGUE = [
     files: [["Alata-Regular.ttf", 400, "normal"]]
   },
   {
+    name: "Allo",
+    folder: "Allo/fonts/variable",
+    category: "sans",
+    source: "Open Source (OFL)",
+    sourceUrl: "https://www.fontshare.com/",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [["AlloVariable.ttf", "100 900", "normal"]]
+  },
+  {
+    name: "Anton",
+    folder: "Anton",
+    category: "display",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Anton",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [["Anton-Regular.ttf", 400, "normal"]]
+  },
+  {
     name: "Archivo",
     folder: "Archivo",
     category: "sans",
@@ -52,6 +95,75 @@ const FONT_CATALOGUE = [
       ["Archivo-VariableFont_wdth,wght.ttf", "100 900", "normal"],
       ["Archivo-Italic-VariableFont_wdth,wght.ttf", "100 900", "italic"]
     ]
+  },
+  {
+    name: "Archivo Black",
+    folder: "Archivo_Black",
+    category: "display",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Archivo+Black",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [["ArchivoBlack-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Arial",
+    folder: "Arial",
+    category: "sans",
+    source: "Monotype System",
+    sourceUrl: "https://www.monotype.com/fonts/arial",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Monotype System / Commercial License)",
+    variable: false,
+    axes: [],
+    files: [
+      ["ARIALLGT.TTF", 300, "normal"],
+      ["ARIALLGTITL.TTF", 300, "italic"],
+      ["ARIAL.TTF", 400, "normal"],
+      ["ARIALI.TTF", 400, "italic"],
+      ["ArialMdm.ttf", 500, "normal"],
+      ["ArialMdmItl.ttf", 500, "italic"],
+      ["ARIALBD.TTF", 700, "normal"],
+      ["ARIALBI.TTF", 700, "italic"],
+      ["ARIBLK.TTF", 900, "normal"]
+    ]
+  },
+  {
+    name: "Arimo",
+    folder: "Arimo",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Arimo",
+    licenseType: "open",
+    licenseLabel: "Open Source (Apache 2.0)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 400, max: 700, default: 400 }],
+    files: [
+      ["Arimo-VariableFont_wght.ttf", "400 700", "normal"],
+      ["Arimo-Italic-VariableFont_wght.ttf", "400 700", "italic"]
+    ]
+  },
+  {
+    name: "Array",
+    folder: "Array",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/array",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    variants: [
+      { label: "Regular", file: "Array-Regular.otf" },
+      { label: "Semibold", file: "Array-Semibold.otf" },
+      { label: "Bold", file: "Array-Bold.otf" },
+      { label: "Wide", file: "Array-Wide.otf" },
+      { label: "Semibold Wide", file: "Array-SemiboldWide.otf" },
+      { label: "Bold Wide", file: "Array-BoldWide.otf" }
+    ],
+    files: [["Array-Regular.otf", 400, "normal"]]
   },
   {
     name: "Atkinson Hyperlegible",
@@ -86,6 +198,164 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Avenir",
+    folder: "Avenir",
+    category: "sans",
+    source: "Monotype / Linotype",
+    sourceUrl: "https://www.monotype.com/fonts/avenir-next-world",
+    licenseType: "restricted",
+    licenseLabel: "Commercial Font (Paid License Required)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Avenir-Light.otf", 300, "normal"],
+      ["Avenir-Book.otf", 400, "normal"],
+      ["Avenir-BookOblique.otf", 400, "italic"],
+      ["Avenir-Roman.otf", 400, "normal"],
+      ["Avenir-Oblique.otf", 400, "italic"],
+      ["Avenir-Medium.otf", 500, "normal"],
+      ["Avenir-Heavy.otf", 700, "normal"],
+      ["Avenir-HeavyOblique.otf", 700, "italic"],
+      ["Avenir-Black.otf", 900, "normal"],
+      ["Avenir-BlackOblique.otf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Barlow",
+    folder: "Barlow",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Barlow",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Barlow-Thin.ttf", 100, "normal"],
+      ["Barlow-ThinItalic.ttf", 100, "italic"],
+      ["Barlow-ExtraLight.ttf", 200, "normal"],
+      ["Barlow-ExtraLightItalic.ttf", 200, "italic"],
+      ["Barlow-Light.ttf", 300, "normal"],
+      ["Barlow-LightItalic.ttf", 300, "italic"],
+      ["Barlow-Regular.ttf", 400, "normal"],
+      ["Barlow-Italic.ttf", 400, "italic"],
+      ["Barlow-Medium.ttf", 500, "normal"],
+      ["Barlow-MediumItalic.ttf", 500, "italic"],
+      ["Barlow-SemiBold.ttf", 600, "normal"],
+      ["Barlow-SemiBoldItalic.ttf", 600, "italic"],
+      ["Barlow-Bold.ttf", 700, "normal"],
+      ["Barlow-BoldItalic.ttf", 700, "italic"],
+      ["Barlow-ExtraBold.ttf", 800, "normal"],
+      ["Barlow-ExtraBoldItalic.ttf", 800, "italic"],
+      ["Barlow-Black.ttf", 900, "normal"],
+      ["Barlow-BlackItalic.ttf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Barlow Condensed",
+    folder: "Barlow_Condensed",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Barlow+Condensed",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["BarlowCondensed-Thin.ttf", 100, "normal"],
+      ["BarlowCondensed-ThinItalic.ttf", 100, "italic"],
+      ["BarlowCondensed-ExtraLight.ttf", 200, "normal"],
+      ["BarlowCondensed-ExtraLightItalic.ttf", 200, "italic"],
+      ["BarlowCondensed-Light.ttf", 300, "normal"],
+      ["BarlowCondensed-LightItalic.ttf", 300, "italic"],
+      ["BarlowCondensed-Regular.ttf", 400, "normal"],
+      ["BarlowCondensed-Italic.ttf", 400, "italic"],
+      ["BarlowCondensed-Medium.ttf", 500, "normal"],
+      ["BarlowCondensed-MediumItalic.ttf", 500, "italic"],
+      ["BarlowCondensed-SemiBold.ttf", 600, "normal"],
+      ["BarlowCondensed-SemiBoldItalic.ttf", 600, "italic"],
+      ["BarlowCondensed-Bold.ttf", 700, "normal"],
+      ["BarlowCondensed-BoldItalic.ttf", 700, "italic"],
+      ["BarlowCondensed-ExtraBold.ttf", 800, "normal"],
+      ["BarlowCondensed-ExtraBoldItalic.ttf", 800, "italic"],
+      ["BarlowCondensed-Black.ttf", 900, "normal"],
+      ["BarlowCondensed-BlackItalic.ttf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Barlow Semi Condensed",
+    folder: "Barlow_Semi_Condensed",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Barlow+Semi+Condensed",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["BarlowSemiCondensed-Thin.ttf", 100, "normal"],
+      ["BarlowSemiCondensed-ThinItalic.ttf", 100, "italic"],
+      ["BarlowSemiCondensed-ExtraLight.ttf", 200, "normal"],
+      ["BarlowSemiCondensed-ExtraLightItalic.ttf", 200, "italic"],
+      ["BarlowSemiCondensed-Light.ttf", 300, "normal"],
+      ["BarlowSemiCondensed-LightItalic.ttf", 300, "italic"],
+      ["BarlowSemiCondensed-Regular.ttf", 400, "normal"],
+      ["BarlowSemiCondensed-Italic.ttf", 400, "italic"],
+      ["BarlowSemiCondensed-Medium.ttf", 500, "normal"],
+      ["BarlowSemiCondensed-MediumItalic.ttf", 500, "italic"],
+      ["BarlowSemiCondensed-SemiBold.ttf", 600, "normal"],
+      ["BarlowSemiCondensed-SemiBoldItalic.ttf", 600, "italic"],
+      ["BarlowSemiCondensed-Bold.ttf", 700, "normal"],
+      ["BarlowSemiCondensed-BoldItalic.ttf", 700, "italic"],
+      ["BarlowSemiCondensed-ExtraBold.ttf", 800, "normal"],
+      ["BarlowSemiCondensed-ExtraBoldItalic.ttf", 800, "italic"],
+      ["BarlowSemiCondensed-Black.ttf", 900, "normal"],
+      ["BarlowSemiCondensed-BlackItalic.ttf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Bebas Neue",
+    folder: "Bebas_Neue",
+    category: "display",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Bebas+Neue",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [["BebasNeue-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Bhopali",
+    folder: "Bhopali",
+    category: "display",
+    source: "Ayaan Ahmed",
+    sourceUrl: "https://ayaanahmedstudios.github.io/bhopali/",
+    licenseType: "restricted",
+    licenseLabel: "Custom Typeface by Ayaan Ahmed",
+    variable: false,
+    axes: [],
+    files: [["Bhopali.otf", 400, "normal"]]
+  },
+  {
+    name: "Bitcount Grid Double",
+    folder: "Bitcount_Grid_Double",
+    category: "mono",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Bitcount+Grid+Double",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "slnt", name: "Slant", min: -8, max: 0, default: 0 },
+      { tag: "CRSV", name: "Cursive", min: 0, max: 1, default: 0.5, step: 0.1 },
+      { tag: "ELSH", name: "Element Shape", min: 0, max: 100, default: 0 },
+      { tag: "ELXP", name: "Element Expansion", min: 0, max: 100, default: 0 }
+    ],
+    files: [["BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf", "100 900", "normal"]]
+  },
+  {
     name: "Bonny",
     folder: "Bonny Variable",
     category: "serif",
@@ -111,6 +381,18 @@ const FONT_CATALOGUE = [
       ["Boska-Variable.ttf", "200 900", "normal"],
       ["Boska-VariableItalic.ttf", "200 900", "italic"]
     ]
+  },
+  {
+    name: "Boxing",
+    folder: "Boxing",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/boxing",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["Boxing-Regular.otf", 400, "normal"]]
   },
   {
     name: "Bricolage Grotesque",
@@ -169,6 +451,18 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Britney",
+    folder: "Britney",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/britney",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 300, max: 900, default: 400 }],
+    files: [["Britney-Variable.ttf", "300 900", "normal"]]
+  },
+  {
     name: "Cabinet Grotesk",
     folder: "Cabinet Grotesk Variable",
     category: "sans",
@@ -197,6 +491,54 @@ const FONT_CATALOGUE = [
       { tag: "YTAS", name: "Ascender Height", min: 1440, max: 1600, default: 1520 }
     ],
     files: [["CalSansVF.ttf", "400 700", "normal"]]
+  },
+  {
+    name: "Cambria",
+    folder: "Cambria",
+    category: "serif",
+    source: "Microsoft / Monotype",
+    sourceUrl: "https://learn.microsoft.com/en-us/typography/font-list/cambria",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Microsoft System / Commercial License)",
+    variable: false,
+    axes: [],
+    files: [["Cambria.ttf", 400, "normal"]]
+  },
+  {
+    name: "Canarina",
+    folder: "Canarina",
+    category: "display",
+    source: "Tunera Type Foundry",
+    sourceUrl: "https://www.tunera.xyz/fonts/canarina/",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [["CanarinaVF.ttf", "100 900", "normal"]]
+  },
+  {
+    name: "Caramel",
+    folder: "Caramel",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["Caramel-Regular.otf", 400, "normal"]]
+  },
+  {
+    name: "Cartoon Slam",
+    folder: "Cartoon Slam",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["Cartoon-Slam.ttf", 400, "normal"]]
   },
   {
     name: "Clash Display",
@@ -247,6 +589,18 @@ const FONT_CATALOGUE = [
     files: [["CMGeom-Regular.ttf", 400, "normal"]]
   },
   {
+    name: "CN 2012",
+    folder: "CN 2012",
+    category: "display",
+    source: "Custom / Brand",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary / Unofficial Brand Font",
+    variable: false,
+    axes: [],
+    files: [["CN 2012.ttf", 400, "normal"]]
+  },
+  {
     name: "Coconat",
     folder: "Coconat",
     category: "display",
@@ -260,6 +614,24 @@ const FONT_CATALOGUE = [
       ["Coconat-Regular.otf", 400, "normal"],
       ["Coconat-Demi.otf", 600, "normal"],
       ["Coconat-Bold.otf", 800, "normal"]
+    ]
+  },
+  {
+    name: "Compagnon",
+    folder: "Compagnon",
+    category: "serif",
+    source: "Velvetyne Type Foundry",
+    sourceUrl: "https://velvetyne.fr/fonts/compagnon/",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Compagnon-Light.otf", 300, "normal"],
+      ["Compagnon-LightItalic.otf", 300, "italic"],
+      ["Compagnon-Roman.otf", 400, "normal"],
+      ["Compagnon-Medium.otf", 500, "normal"],
+      ["Compagnon-Bold.otf", 700, "normal"]
     ]
   },
   {
@@ -282,6 +654,21 @@ const FONT_CATALOGUE = [
     files: [["coolvetica rg.otf", 400, "normal"]]
   },
   {
+    name: "Cooper",
+    folder: "Cooper",
+    category: "serif",
+    source: "Indestructible Type",
+    sourceUrl: "https://indestructibletype.com/Cooper.html",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 900, default: 400 }],
+    files: [
+      ["Cooper[wght].ttf", "200 900", "normal"],
+      ["Cooper-Italic[wght].ttf", "200 900", "italic"]
+    ]
+  },
+  {
     name: "Coral Pixels",
     folder: "Coral Pixels",
     category: "mono",
@@ -292,6 +679,39 @@ const FONT_CATALOGUE = [
     variable: false,
     axes: [],
     files: [["CoralPixels-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Cormorant Garamond",
+    folder: "Cormorant_Garamond",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Cormorant+Garamond",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 300, max: 700, default: 400 }],
+    files: [
+      ["CormorantGaramond-VariableFont_wght.ttf", "300 700", "normal"],
+      ["CormorantGaramond-Italic-VariableFont_wght.ttf", "300 700", "italic"]
+    ]
+  },
+  {
+    name: "Cossette Texte",
+    folder: "Cossette Texte",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Cossette+Texte",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    variants: [
+      { label: "Texte Regular", file: "CossetteTexte-Regular.ttf" },
+      { label: "Texte Bold", file: "CossetteTexte-Bold.ttf" },
+      { label: "Titre Regular", file: "CossetteTitre-Regular.ttf" },
+      { label: "Titre Bold", file: "CossetteTitre-Bold.ttf" }
+    ],
+    files: [["CossetteTexte-Regular.ttf", 400, "normal"]]
   },
   {
     name: "Delight",
@@ -378,6 +798,21 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Emirates",
+    folder: "Emirates",
+    category: "sans",
+    source: "Omnibus-Type / Emirates",
+    sourceUrl: "https://www.omnibus-type.com/custom/the-emirates/",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Emirates Brand — Not Licensed for Public Use)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Emirates Medium.ttf", 500, "normal"],
+      ["Emirates Bold.ttf", 700, "normal"]
+    ]
+  },
+  {
     name: "Epilogue",
     folder: "Epilogue",
     category: "sans",
@@ -393,6 +828,18 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Excessive",
+    folder: "Excessive",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["Excessive-ExtraCondensed.otf", 400, "normal"]]
+  },
+  {
     name: "Excon",
     folder: "Excon Variable",
     category: "sans",
@@ -405,6 +852,24 @@ const FONT_CATALOGUE = [
     files: [["Excon-Variable.ttf", "100 900", "normal"]]
   },
   {
+    name: "Expo Arabic",
+    folder: "Expo Arabic",
+    category: "sans",
+    source: "Expo 2020 / Custom",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary / Verify Commercial License",
+    variable: false,
+    axes: [],
+    files: [
+      ["Expo Arabic Light.ttf", 300, "normal"],
+      ["Expo Arabic Book.ttf", 400, "normal"],
+      ["Expo Arabic Medium.ttf", 500, "normal"],
+      ["Expo Arabic SemiBold.ttf", 600, "normal"],
+      ["Expo Arabic Bold.ttf", 700, "normal"]
+    ]
+  },
+  {
     name: "Faculty Glyphic",
     folder: "Faculty Glyphic",
     category: "serif",
@@ -415,6 +880,56 @@ const FONT_CATALOGUE = [
     variable: false,
     axes: [],
     files: [["FacultyGlyphic-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Familjen Grotesk",
+    folder: "FamiljenGrotesk",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Familjen+Grotesk",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 400, max: 700, default: 400 }],
+    files: [
+      ["FamiljenGrotesk-Variable.ttf", "400 700", "normal"],
+      ["FamiljenGrotesk-VariableItalic.ttf", "400 700", "italic"]
+    ]
+  },
+  {
+    name: "Figtree",
+    folder: "Figtree",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Figtree",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 300, max: 900, default: 400 }],
+    files: [
+      ["Figtree-VariableFont_wght.ttf", "300 900", "normal"],
+      ["Figtree-Italic-VariableFont_wght.ttf", "300 900", "italic"]
+    ]
+  },
+  {
+    name: "Fraunces",
+    folder: "Fraunces",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Fraunces",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "opsz", name: "Optical Size", min: 9, max: 144, default: 36 },
+      { tag: "SOFT", name: "Softness", min: 0, max: 100, default: 0 },
+      { tag: "WONK", name: "Wonky", min: 0, max: 1, default: 0, step: 1 }
+    ],
+    files: [
+      ["Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf", "100 900", "normal"],
+      ["Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf", "100 900", "italic"]
+    ]
   },
   {
     name: "FT88",
@@ -436,6 +951,18 @@ const FONT_CATALOGUE = [
       { label: "Serif", file: "FT88-Serif.ttf" }
     ],
     files: [["FT88-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Gaisyr Mono",
+    folder: "Gaisyr Mono",
+    category: "mono",
+    source: "Dinamo",
+    sourceUrl: "https://abcdinamo.com/catalogue",
+    licenseType: "restricted",
+    licenseLabel: "Commercial / Trial License (Dinamo)",
+    variable: false,
+    axes: [],
+    files: [["ABCGaisyrMono-Regular.ttf", 400, "normal"]]
   },
   {
     name: "Geist",
@@ -487,6 +1014,18 @@ const FONT_CATALOGUE = [
     files: [["GeistPixel-Square.otf", 400, "normal"]]
   },
   {
+    name: "Geist Serif",
+    folder: "Geist Serif",
+    category: "serif",
+    source: "Vercel",
+    sourceUrl: "https://vercel.com/font",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "ELSH", name: "Element Shape", min: 0, max: 100, default: 0 }],
+    files: [["GeistSerif[ELSH].ttf", "400 700", "normal"]]
+  },
+  {
     name: "General Sans",
     folder: "General Sans Variable",
     category: "sans",
@@ -517,6 +1056,90 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Ginto Nord",
+    folder: "Ginto Nord",
+    category: "sans",
+    source: "Dinamo",
+    sourceUrl: "https://abcdinamo.com/typefaces/ginto",
+    licenseType: "restricted",
+    licenseLabel: "Commercial / Trial License (Dinamo)",
+    variable: false,
+    axes: [],
+    files: [
+      ["ABCGintoNord-Hairline.otf", 100, "normal"],
+      ["ABCGintoNord-HairlineIta.otf", 100, "italic"],
+      ["ABCGintoNord-Thin.otf", 200, "normal"],
+      ["ABCGintoNord-ThinIta.otf", 200, "italic"],
+      ["ABCGintoNord-Light.otf", 300, "normal"],
+      ["ABCGintoNord-LightIta.otf", 300, "italic"],
+      ["ABCGintoNord-Regular.otf", 400, "normal"],
+      ["ABCGintoNord-RegularIta.otf", 400, "italic"],
+      ["ABCGintoNord-Medium.otf", 500, "normal"],
+      ["ABCGintoNord-MediumIta.otf", 500, "italic"],
+      ["ABCGintoNord-Bold.otf", 700, "normal"],
+      ["ABCGintoNord-BoldIta.otf", 700, "italic"],
+      ["ABCGintoNord-Black.otf", 800, "normal"],
+      ["ABCGintoNord-BlackIta.otf", 800, "italic"],
+      ["ABCGintoNord-Ultra.otf", 900, "normal"],
+      ["ABCGintoNord-UltraIta.otf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Google Sans",
+    folder: "Google_Sans",
+    category: "sans",
+    source: "Google Design",
+    sourceUrl: "https://design.google/",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Google Brand — Verify License)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 400, max: 700, default: 400 },
+      { tag: "GRAD", name: "Grade", min: -50, max: 200, default: 0 },
+      { tag: "opsz", name: "Optical Size", min: 17, max: 18, default: 17 }
+    ],
+    files: [
+      ["GoogleSans-VariableFont_GRAD,opsz,wght.ttf", "400 700", "normal"],
+      ["GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf", "400 700", "italic"]
+    ]
+  },
+  {
+    name: "Google Sans Code",
+    folder: "Google_Sans_Code",
+    category: "mono",
+    source: "Google Design",
+    sourceUrl: "https://fonts.google.com/specimen/Google+Sans+Code",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 300, max: 800, default: 400 },
+      { tag: "MONO", name: "Monospace", min: 0, max: 1, default: 1, step: 0.1 }
+    ],
+    files: [
+      ["GoogleSansCode-VariableFont_MONO,wght.ttf", "300 800", "normal"],
+      ["GoogleSansCode-Italic-VariableFont_MONO,wght.ttf", "300 800", "italic"]
+    ]
+  },
+  {
+    name: "Google Sans Flex",
+    folder: "Google_Sans_Flex",
+    category: "sans",
+    source: "Google Design",
+    sourceUrl: "https://design.google/",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 1000, default: 400 },
+      { tag: "wdth", name: "Width", min: 25, max: 151, default: 100 },
+      { tag: "opsz", name: "Optical Size", min: 6, max: 144, default: 32 },
+      { tag: "slnt", name: "Slant", min: -10, max: 0, default: 0 },
+      { tag: "ROND", name: "Roundness", min: 0, max: 100, default: 0 }
+    ],
+    files: [["GoogleSansFlex-VariableFont_ROND,opsz,slnt,wdth,wght.ttf", "100 1000", "normal"]]
+  },
+  {
     name: "Handjet",
     folder: "Handjet",
     category: "mono",
@@ -533,6 +1156,36 @@ const FONT_CATALOGUE = [
     files: [["Handjet-VariableFont_ELGR,ELSH,wght.ttf", "100 900", "normal"]]
   },
   {
+    name: "Helvetica",
+    folder: "Helvetica",
+    category: "sans",
+    source: "Monotype / Linotype",
+    sourceUrl: "https://www.monotype.com/fonts/helvetica",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Monotype / Commercial License Required)",
+    variable: false,
+    axes: [],
+    files: [
+      ["helvetica-light-587ebe5a59211.ttf", 300, "normal"],
+      ["Helvetica.ttf", 400, "normal"],
+      ["Helvetica-Oblique.ttf", 400, "italic"],
+      ["Helvetica-Bold.ttf", 700, "normal"],
+      ["Helvetica-BoldOblique.ttf", 700, "italic"]
+    ]
+  },
+  {
+    name: "HIROMISAKE",
+    folder: "HIROMISAKE",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Free Personal Use / Verify Commercial License",
+    variable: false,
+    axes: [],
+    files: [["HIROMISAKE.ttf", 400, "normal"]]
+  },
+  {
     name: "Host Grotesk",
     folder: "Host Grotesk",
     category: "sans",
@@ -545,6 +1198,24 @@ const FONT_CATALOGUE = [
     files: [
       ["HostGrotesk-VariableFont_wght.ttf", "300 800", "normal"],
       ["HostGrotesk-Italic-VariableFont_wght.ttf", "300 800", "italic"]
+    ]
+  },
+  {
+    name: "IBM Plex Sans",
+    folder: "IBM_Plex_Sans",
+    category: "sans",
+    source: "Google Fonts / IBM",
+    sourceUrl: "https://fonts.google.com/specimen/IBM+Plex+Sans",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 700, default: 400 },
+      { tag: "wdth", name: "Width", min: 75, max: 100, default: 100 }
+    ],
+    files: [
+      ["IBMPlexSans-VariableFont_wdth,wght.ttf", "100 700", "normal"],
+      ["IBMPlexSans-Italic-VariableFont_wdth,wght.ttf", "100 700", "italic"]
     ]
   },
   {
@@ -578,6 +1249,36 @@ const FONT_CATALOGUE = [
     files: [["Inter-VariableFont_opsz,wght.ttf", "100 900", "normal"]]
   },
   {
+    name: "Inter Tight",
+    folder: "Inter_Tight",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Inter+Tight",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [
+      ["InterTight-VariableFont_wght.ttf", "100 900", "normal"],
+      ["InterTight-Italic-VariableFont_wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "JetBrains Mono",
+    folder: "JetBrains_Mono",
+    category: "mono",
+    source: "Google Fonts / JetBrains",
+    sourceUrl: "https://fonts.google.com/specimen/JetBrains+Mono",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 800, default: 400 }],
+    files: [
+      ["JetBrainsMono-VariableFont_wght.ttf", "100 800", "normal"],
+      ["JetBrainsMono-Italic-VariableFont_wght.ttf", "100 800", "italic"]
+    ]
+  },
+  {
     name: "Jost",
     folder: "Jost",
     category: "sans",
@@ -603,6 +1304,103 @@ const FONT_CATALOGUE = [
       { tag: "wdth", name: "Width", min: 100, max: 125, default: 100 }
     ],
     files: [["KalniaGlaze-VariableFont_wdth,wght.ttf", "100 700", "normal"]]
+  },
+  {
+    name: "Kanit",
+    folder: "Kanit",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Kanit",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Kanit-Thin.ttf", 100, "normal"],
+      ["Kanit-ThinItalic.ttf", 100, "italic"],
+      ["Kanit-ExtraLight.ttf", 200, "normal"],
+      ["Kanit-ExtraLightItalic.ttf", 200, "italic"],
+      ["Kanit-Light.ttf", 300, "normal"],
+      ["Kanit-LightItalic.ttf", 300, "italic"],
+      ["Kanit-Regular.ttf", 400, "normal"],
+      ["Kanit-Italic.ttf", 400, "italic"],
+      ["Kanit-Medium.ttf", 500, "normal"],
+      ["Kanit-MediumItalic.ttf", 500, "italic"],
+      ["Kanit-SemiBold.ttf", 600, "normal"],
+      ["Kanit-SemiBoldItalic.ttf", 600, "italic"],
+      ["Kanit-Bold.ttf", 700, "normal"],
+      ["Kanit-BoldItalic.ttf", 700, "italic"],
+      ["Kanit-ExtraBold.ttf", 800, "normal"],
+      ["Kanit-ExtraBoldItalic.ttf", 800, "italic"],
+      ["Kanit-Black.ttf", 900, "normal"],
+      ["Kanit-BlackItalic.ttf", 900, "italic"]
+    ]
+  },
+  {
+    name: "Karla",
+    folder: "Karla",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Karla",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 800, default: 400 }],
+    files: [
+      ["Karla-VariableFont_wght.ttf", "200 800", "normal"],
+      ["Karla-Italic-VariableFont_wght.ttf", "200 800", "italic"]
+    ]
+  },
+  {
+    name: "Khand",
+    folder: "Khand",
+    category: "sans",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/khand",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 300, max: 700, default: 400 }],
+    files: [["Khand-Variable.ttf", "300 700", "normal"]]
+  },
+  {
+    name: "Kihim",
+    folder: "Kihim",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/kihim",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["Kihim-Regular.otf", 400, "normal"]]
+  },
+  {
+    name: "Kiona",
+    folder: "Kiona",
+    category: "sans",
+    source: "Ellen Luff Type",
+    sourceUrl: "https://ellenlufftype.com/kiona/",
+    licenseType: "restricted",
+    licenseLabel: "Commercial Font (Paid License Required)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Kiona-Regular.ttf", 400, "normal"],
+      ["Kiona-Italic.ttf", 400, "italic"]
+    ]
+  },
+  {
+    name: "Kripa",
+    folder: "Kripa",
+    category: "sans",
+    source: "Open Foundry",
+    sourceUrl: "",
+    licenseType: "open",
+    licenseLabel: "Verify Local EULA / License",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [["Kripa-VariableFont_wght.ttf", "100 900", "normal"]]
   },
   {
     name: "Lama Sans",
@@ -662,6 +1460,72 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Lilex",
+    folder: "Lilex",
+    category: "mono",
+    source: "Google Fonts",
+    sourceUrl: "https://github.com/mishamyrt/Lilex",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 700, default: 400 }],
+    files: [
+      ["Lilex-VariableFont_wght.ttf", "100 700", "normal"],
+      ["Lilex-Italic-VariableFont_wght.ttf", "100 700", "italic"]
+    ]
+  },
+  {
+    name: "Lombard",
+    folder: "Lombard",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["Lombard-regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Lora",
+    folder: "Lora",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Lora",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 400, max: 700, default: 400 }],
+    files: [
+      ["Lora-VariableFont_wght.ttf", "400 700", "normal"],
+      ["Lora-Italic-VariableFont_wght.ttf", "400 700", "italic"]
+    ]
+  },
+  {
+    name: "Lubalin Graph ITC",
+    folder: "Lubalin Graph ITC Turner Bold",
+    category: "serif",
+    source: "ITC / MyFonts",
+    sourceUrl: "https://www.myfonts.com/collections/lubalin-graph-font-itc/",
+    licenseType: "restricted",
+    licenseLabel: "Commercial Font (Paid License Required)",
+    variable: false,
+    axes: [],
+    files: [["Lubalin Graph ITC Turner Bold.otf", 700, "normal"]]
+  },
+  {
+    name: "Manosque",
+    folder: "Manosque",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["Manosque-Regular.ttf", 400, "normal"]]
+  },
+  {
     name: "Manrope",
     folder: "Manrope",
     category: "sans",
@@ -672,6 +1536,21 @@ const FONT_CATALOGUE = [
     variable: true,
     axes: [{ tag: "wght", name: "Weight", min: 200, max: 800, default: 400 }],
     files: [["Manrope-VariableFont_wght.ttf", "200 800", "normal"]]
+  },
+  {
+    name: "Martian Mono",
+    folder: "Martian Mono",
+    category: "mono",
+    source: "Google Fonts / Evil Martians",
+    sourceUrl: "https://fonts.google.com/specimen/Martian+Mono",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 800, default: 400 },
+      { tag: "wdth", name: "Width", min: 75, max: 112.5, default: 100 }
+    ],
+    files: [["MartianMono-VariableFont_wdth,wght.ttf", "100 800", "normal"]]
   },
   {
     name: "Melodrama",
@@ -737,6 +1616,21 @@ const FONT_CATALOGUE = [
     files: [["MomoTrustSans-VariableFont_wght.ttf", "200 800", "normal"]]
   },
   {
+    name: "Montserrat",
+    folder: "Montserrat",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Montserrat",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [
+      ["Montserrat-VariableFont_wght.ttf", "100 900", "normal"],
+      ["Montserrat-Italic-VariableFont_wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
     name: "Mozilla Headline",
     folder: "Mozilla Headline",
     category: "display",
@@ -774,6 +1668,54 @@ const FONT_CATALOGUE = [
     variable: true,
     axes: [{ tag: "wght", name: "Weight", min: 200, max: 800, default: 400 }],
     files: [["NationalPark-VariableFont_wght.ttf", "200 800", "normal"]]
+  },
+  {
+    name: "New Title",
+    folder: "NewTitle",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/new-title",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 700, default: 500 }],
+    files: [["NewTitle-Variable.ttf", "200 700", "normal"]]
+  },
+  {
+    name: "Noto Sans",
+    folder: "Noto_Sans",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Noto+Sans",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "wdth", name: "Width", min: 62.5, max: 100, default: 100 }
+    ],
+    files: [
+      ["NotoSans-VariableFont_wdth,wght.ttf", "100 900", "normal"],
+      ["NotoSans-Italic-VariableFont_wdth,wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "Noto Serif",
+    folder: "Noto_Serif",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Noto+Serif",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "wdth", name: "Width", min: 62.5, max: 100, default: 100 }
+    ],
+    files: [
+      ["NotoSerif-VariableFont_wdth,wght.ttf", "100 900", "normal"],
+      ["NotoSerif-Italic-VariableFont_wdth,wght.ttf", "100 900", "italic"]
+    ]
   },
   {
     name: "Nunito",
@@ -846,6 +1788,24 @@ const FONT_CATALOGUE = [
     files: [["Ojuju-VariableFont_wght.ttf", "200 800", "normal"]]
   },
   {
+    name: "Open Sans",
+    folder: "Open_Sans",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Open+Sans",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 300, max: 800, default: 400 },
+      { tag: "wdth", name: "Width", min: 75, max: 100, default: 100 }
+    ],
+    files: [
+      ["OpenSans-VariableFont_wdth,wght.ttf", "300 800", "normal"],
+      ["OpenSans-Italic-VariableFont_wdth,wght.ttf", "300 800", "italic"]
+    ]
+  },
+  {
     name: "Ortica Angular",
     folder: "Ortica Angular",
     category: "serif",
@@ -856,6 +1816,35 @@ const FONT_CATALOGUE = [
     variable: false,
     axes: [],
     files: [["OrticaAngular-Bold.otf", 700, "normal"]]
+  },
+  {
+    name: "Other Hand",
+    folder: "Other Hand",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    variants: [
+      { label: "Regular", file: "OtherHand.otf" },
+      { label: "Alt", file: "OtherHand-Alt.otf" },
+      { label: "Medium", file: "OtherHand-Medium.otf" }
+    ],
+    files: [["OtherHand.otf", 400, "normal"]]
+  },
+  {
+    name: "Outfit",
+    folder: "Outfit",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Outfit",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [["Outfit-VariableFont_wght.ttf", "100 900", "normal"]]
   },
   {
     name: "Panchang",
@@ -894,6 +1883,36 @@ const FONT_CATALOGUE = [
     files: [["PicaflorGX.ttf", "40 300", "normal"]]
   },
   {
+    name: "Playfair Display",
+    folder: "Playfair_Display",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Playfair+Display",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 400, max: 900, default: 400 }],
+    files: [
+      ["PlayfairDisplay-VariableFont_wght.ttf", "400 900", "normal"],
+      ["PlayfairDisplay-Italic-VariableFont_wght.ttf", "400 900", "italic"]
+    ]
+  },
+  {
+    name: "Plus Jakarta Sans",
+    folder: "PlusJakartaSans",
+    category: "sans",
+    source: "Google Fonts / Fontshare",
+    sourceUrl: "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 800, default: 400 }],
+    files: [
+      ["PlusJakartaSans-Variable.ttf", "200 800", "normal"],
+      ["PlusJakartaSans-VariableItalic.ttf", "200 800", "italic"]
+    ]
+  },
+  {
     name: "Poppins",
     folder: "Poppins Variable",
     category: "sans",
@@ -906,6 +1925,21 @@ const FONT_CATALOGUE = [
     files: [
       ["Poppins-Variable.ttf", "100 900", "normal"],
       ["Poppins-VariableItalic.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "Pramukh Rounded",
+    folder: "PramukhRounded",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/pramukh-rounded",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 900, default: 400 }],
+    files: [
+      ["PramukhRounded-Variable.ttf", "200 900", "normal"],
+      ["PramukhRounded-VariableItalic.ttf", "200 900", "italic"]
     ]
   },
   {
@@ -945,6 +1979,37 @@ const FONT_CATALOGUE = [
       ["Product Sans Italic.ttf", 400, "italic"],
       ["Product Sans Bold.ttf", 700, "normal"],
       ["Product Sans Bold Italic.ttf", 700, "italic"]
+    ]
+  },
+  {
+    name: "Prompt",
+    folder: "Prompt",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Prompt",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["Prompt-Thin.ttf", 100, "normal"],
+      ["Prompt-ThinItalic.ttf", 100, "italic"],
+      ["Prompt-ExtraLight.ttf", 200, "normal"],
+      ["Prompt-ExtraLightItalic.ttf", 200, "italic"],
+      ["Prompt-Light.ttf", 300, "normal"],
+      ["Prompt-LightItalic.ttf", 300, "italic"],
+      ["Prompt-Regular.ttf", 400, "normal"],
+      ["Prompt-Italic.ttf", 400, "italic"],
+      ["Prompt-Medium.ttf", 500, "normal"],
+      ["Prompt-MediumItalic.ttf", 500, "italic"],
+      ["Prompt-SemiBold.ttf", 600, "normal"],
+      ["Prompt-SemiBoldItalic.ttf", 600, "italic"],
+      ["Prompt-Bold.ttf", 700, "normal"],
+      ["Prompt-BoldItalic.ttf", 700, "italic"],
+      ["Prompt-ExtraBold.ttf", 800, "normal"],
+      ["Prompt-ExtraBoldItalic.ttf", 800, "italic"],
+      ["Prompt-Black.ttf", 900, "normal"],
+      ["Prompt-BlackItalic.ttf", 900, "italic"]
     ]
   },
   {
@@ -993,6 +2058,21 @@ const FONT_CATALOGUE = [
     variable: true,
     axes: [{ tag: "wght", name: "Weight", min: 300, max: 700, default: 400 }],
     files: [["Quicksand-Variable.ttf", "300 700", "normal"]]
+  },
+  {
+    name: "Raleway",
+    folder: "Raleway",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Raleway",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [
+      ["Raleway-VariableFont_wght.ttf", "100 900", "normal"],
+      ["Raleway-Italic-VariableFont_wght.ttf", "100 900", "italic"]
+    ]
   },
   {
     name: "Red Hat Display",
@@ -1080,6 +2160,131 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Roboto",
+    folder: "Roboto",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Roboto",
+    licenseType: "open",
+    licenseLabel: "Open Source (Apache 2.0 / SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "wdth", name: "Width", min: 75, max: 100, default: 100 }
+    ],
+    files: [
+      ["Roboto-VariableFont_wdth,wght.ttf", "100 900", "normal"],
+      ["Roboto-Italic-VariableFont_wdth,wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "Roboto Condensed",
+    folder: "Roboto_Condensed",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Roboto+Condensed",
+    licenseType: "open",
+    licenseLabel: "Open Source (Apache 2.0 / SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [
+      ["RobotoCondensed-VariableFont_wght.ttf", "100 900", "normal"],
+      ["RobotoCondensed-Italic-VariableFont_wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "Roboto Mono",
+    folder: "Roboto_Mono",
+    category: "mono",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Roboto+Mono",
+    licenseType: "open",
+    licenseLabel: "Open Source (Apache 2.0)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 700, default: 400 }],
+    files: [
+      ["RobotoMono-VariableFont_wght.ttf", "100 700", "normal"],
+      ["RobotoMono-Italic-VariableFont_wght.ttf", "100 700", "italic"]
+    ]
+  },
+  {
+    name: "Roboto Serif",
+    folder: "Roboto_Serif",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Roboto+Serif",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "wdth", name: "Width", min: 50, max: 150, default: 100 },
+      { tag: "opsz", name: "Optical Size", min: 8, max: 144, default: 24 },
+      { tag: "GRAD", name: "Grade", min: -50, max: 100, default: 0 }
+    ],
+    files: [
+      ["RobotoSerif-VariableFont_GRAD,opsz,wdth,wght.ttf", "100 900", "normal"],
+      ["RobotoSerif-Italic-VariableFont_GRAD,opsz,wdth,wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
+    name: "Roboto Slab",
+    folder: "Roboto_Slab",
+    category: "serif",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Roboto+Slab",
+    licenseType: "open",
+    licenseLabel: "Open Source (Apache 2.0)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 100, max: 900, default: 400 }],
+    files: [["RobotoSlab-VariableFont_wght.ttf", "100 900", "normal"]]
+  },
+  {
+    name: "Rubik",
+    folder: "Rubik",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Rubik",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 300, max: 900, default: 400 }],
+    files: [
+      ["Rubik-VariableFont_wght.ttf", "300 900", "normal"],
+      ["Rubik-Italic-VariableFont_wght.ttf", "300 900", "italic"]
+    ]
+  },
+  {
+    name: "RX100",
+    folder: "RX100",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/rx-100",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["RX100-Regular.otf", 400, "normal"]]
+  },
+  {
+    name: "Saira",
+    folder: "Saira",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Saira",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "wght", name: "Weight", min: 100, max: 900, default: 400 },
+      { tag: "wdth", name: "Width", min: 50, max: 125, default: 100 }
+    ],
+    files: [
+      ["Saira-VariableFont_wdth,wght.ttf", "100 900", "normal"],
+      ["Saira-Italic-VariableFont_wdth,wght.ttf", "100 900", "italic"]
+    ]
+  },
+  {
     name: "Sansita Swashed",
     folder: "Sansita Swashed",
     category: "display",
@@ -1107,6 +2312,21 @@ const FONT_CATALOGUE = [
     ]
   },
   {
+    name: "Schibsted Grotesk",
+    folder: "Schibsted_Grotesk",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Schibsted+Grotesk",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 400, max: 900, default: 400 }],
+    files: [
+      ["SchibstedGrotesk-VariableFont_wght.ttf", "400 900", "normal"],
+      ["SchibstedGrotesk-Italic-VariableFont_wght.ttf", "400 900", "italic"]
+    ]
+  },
+  {
     name: "Science Gothic",
     folder: "Science Gothic",
     category: "sans",
@@ -1122,6 +2342,18 @@ const FONT_CATALOGUE = [
       { tag: "slnt", name: "Slant", min: -10, max: 0, default: 0 }
     ],
     files: [["ScienceGothic-VariableFont_CTRS,slnt,wdth,wght.ttf", "100 900", "normal"]]
+  },
+  {
+    name: "Segment",
+    folder: "Segment",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/segment",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["Segment-Regular.otf", 400, "normal"]]
   },
   {
     name: "Sekuya",
@@ -1160,6 +2392,18 @@ const FONT_CATALOGUE = [
     files: [["SinistreVF.ttf", "400 900", "normal"]]
   },
   {
+    name: "Skyfont",
+    folder: "Skyfont",
+    category: "display",
+    source: "Skyfont",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Non-Commercial Use Only",
+    variable: false,
+    axes: [],
+    files: [["Skyfont-NonCommercial.otf", 400, "normal"]]
+  },
+  {
     name: "Sora",
     folder: "Sora Variable",
     category: "sans",
@@ -1172,6 +2416,43 @@ const FONT_CATALOGUE = [
     files: [
       ["Sora-Variable.ttf", "100 800", "normal"],
       ["Sora-VariableItalic.ttf", "100 800", "italic"]
+    ]
+  },
+  {
+    name: "Soria",
+    folder: "Soria",
+    category: "serif",
+    source: "Free Faces",
+    sourceUrl: "https://www.freefaces.gallery/typefaces/soria",
+    licenseType: "open",
+    licenseLabel: "Free for Personal & Commercial Use",
+    variable: false,
+    axes: [],
+    files: [["Soria font.ttf", 400, "normal"]]
+  },
+  {
+    name: "Source Sans Pro",
+    folder: "Source Sans Pro",
+    category: "sans",
+    source: "Adobe / Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Source+Sans+3",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["SourceSansPro-ExtraLight.ttf", 200, "normal"],
+      ["SourceSansPro-ExtraLightItalic.ttf", 200, "italic"],
+      ["SourceSansPro-Light.ttf", 300, "normal"],
+      ["SourceSansPro-LightItalic.ttf", 300, "italic"],
+      ["SourceSansPro-Regular.ttf", 400, "normal"],
+      ["SourceSansPro-Italic.ttf", 400, "italic"],
+      ["SourceSansPro-SemiBold.ttf", 600, "normal"],
+      ["SourceSansPro-SemiBoldItalic.ttf", 600, "italic"],
+      ["SourceSansPro-Bold.ttf", 700, "normal"],
+      ["SourceSansPro-BoldItalic.ttf", 700, "italic"],
+      ["SourceSansPro-Black.ttf", 900, "normal"],
+      ["SourceSansPro-BlackItalic.ttf", 900, "italic"]
     ]
   },
   {
@@ -1233,6 +2514,42 @@ const FONT_CATALOGUE = [
     variable: true,
     axes: [{ tag: "wght", name: "Weight", min: 200, max: 700, default: 400 }],
     files: [["StackSansText-VariableFont_wght.ttf", "200 700", "normal"]]
+  },
+  {
+    name: "Stardom",
+    folder: "Stardom",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/stardom",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["Stardom-Regular.otf", 400, "normal"]]
+  },
+  {
+    name: "Story Script",
+    folder: "Story Script",
+    category: "display",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Story+Script",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [["StoryScript-Regular.ttf", 400, "normal"]]
+  },
+  {
+    name: "Styro",
+    folder: "Styro",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/styro",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: true,
+    axes: [{ tag: "wght", name: "Weight", min: 200, max: 900, default: 400 }],
+    files: [["Styro-Variable.ttf", "200 900", "normal"]]
   },
   {
     name: "Supreme",
@@ -1442,6 +2759,36 @@ const FONT_CATALOGUE = [
     files: [["Unbounded-VariableFont_wght.ttf", "200 900", "normal"]]
   },
   {
+    name: "Unrealised",
+    folder: "Unrealised",
+    category: "display",
+    source: "Display Foundry",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Verify Local EULA / License",
+    variable: false,
+    axes: [],
+    files: [["unrealised.ttf", 400, "normal"]]
+  },
+  {
+    name: "Warner Bros Sans",
+    folder: "Warner Bros Sans",
+    category: "sans",
+    source: "Warner Bros.",
+    sourceUrl: "",
+    licenseType: "restricted",
+    licenseLabel: "Proprietary (Brand Font — Not Licensed for Public Use)",
+    variable: false,
+    axes: [],
+    variants: [
+      { label: "Regular", file: "Warner Bros Sans Regular.ttf" },
+      { label: "Bold", file: "Warner Bros Sans Bold.ttf" },
+      { label: "Heavy", file: "Warner Bros Sans Heavy.ttf" },
+      { label: "Condensed", file: "Warner Bros Sans Cond.ttf" }
+    ],
+    files: [["Warner Bros Sans Regular.ttf", 400, "normal"]]
+  },
+  {
     name: "Wistteria Sans",
     folder: "Wistteria Sans",
     category: "display",
@@ -1467,6 +2814,51 @@ const FONT_CATALOGUE = [
       ["WorkSans-VariableFont_wght.ttf", "100 900", "normal"],
       ["WorkSans-Italic-VariableFont_wght.ttf", "100 900", "italic"]
     ]
+  },
+  {
+    name: "Workbench",
+    folder: "Workbench",
+    category: "mono",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Workbench",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: true,
+    axes: [
+      { tag: "BLED", name: "Bleed", min: 0, max: 100, default: 0 },
+      { tag: "SCAN", name: "Scanlines", min: -53, max: 100, default: 0 }
+    ],
+    files: [["Workbench-Regular-VariableFont_BLED,SCAN.ttf", "400 400", "normal"]]
+  },
+  {
+    name: "Zen Kaku Gothic New",
+    folder: "Zen Kaku Gothic New",
+    category: "sans",
+    source: "Google Fonts",
+    sourceUrl: "https://fonts.google.com/specimen/Zen+Kaku+Gothic+New",
+    licenseType: "open",
+    licenseLabel: "Open Source (SIL OFL)",
+    variable: false,
+    axes: [],
+    files: [
+      ["ZenKakuGothicNew-Light.ttf", 300, "normal"],
+      ["ZenKakuGothicNew-Regular.ttf", 400, "normal"],
+      ["ZenKakuGothicNew-Medium.ttf", 500, "normal"],
+      ["ZenKakuGothicNew-Bold.ttf", 700, "normal"],
+      ["ZenKakuGothicNew-Black.ttf", 900, "normal"]
+    ]
+  },
+  {
+    name: "Zina",
+    folder: "Zina",
+    category: "display",
+    source: "Fontshare",
+    sourceUrl: "https://www.fontshare.com/fonts/zina",
+    licenseType: "open",
+    licenseLabel: "Free Commercial (Fontshare)",
+    variable: false,
+    axes: [],
+    files: [["Zina-Regular.otf", 400, "normal"]]
   }
 ];
 
